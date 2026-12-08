@@ -1,0 +1,163 @@
+{
+  "title": "Morning Rush at the Store",
+  "level": "A2",
+  "summary": "朝食を買いに来た客が、店員や後ろに並ぶ客と言葉を交わしながら、慌てて買い物を済ませる。",
+  "speakers": [
+    {
+      "id": "s1",
+      "name": "Aiko",
+      "role_label": "customer",
+      "persona": "in a hurry, polite and apologetic"
+    },
+    {
+      "id": "s2",
+      "name": "Riku",
+      "role_label": "clerk",
+      "persona": "cheerful, new at the job, helpful"
+    },
+    {
+      "id": "s3",
+      "name": "Sora",
+      "role_label": "other customer",
+      "persona": "thoughtful, a little embarrassed"
+    }
+  ],
+  "turns": [
+    {
+      "index": 0,
+      "speaker_id": "s2",
+      "text": "Hi there! Welcome in. Anything I can help you find this morning?",
+      "stage_note": "looking up from the register",
+      "ja": "いらっしゃいませ。お探しものはありますか？",
+      "variants": []
+    },
+    {
+      "index": 1,
+      "speaker_id": "s1",
+      "text": "Yes, thanks. Where are the egg salad sandwiches? I only have ten minutes.",
+      "stage_note": "holding a shopping basket",
+      "ja": "はい、お願いします。タマゴサラダのサンドイッチはどこですか？10分しかないんです。",
+      "variants": [
+        "Yes thanks, where are the sandwiches?"
+      ]
+    },
+    {
+      "index": 2,
+      "speaker_id": "s2",
+      "text": "They're in the back, right past the drinks. Want me to warm one up?",
+      "stage_note": "pointing down the aisle",
+      "ja": "奥の、飲み物の棚を過ぎたところですよ。温めましょうか？",
+      "variants": []
+    },
+    {
+      "index": 3,
+      "speaker_id": "s1",
+      "text": "Yes please, that'd be great. Can I also get a coffee, black please?",
+      "stage_note": "heading for the sandwiches",
+      "ja": "はい、お願いします。コーヒーももらえますか？ブラックでお願いします。",
+      "variants": [
+        "Yes please! And a black coffee."
+      ]
+    },
+    {
+      "index": 4,
+      "speaker_id": "s3",
+      "text": "Sorry to interrupt, but do you sell phone chargers here?",
+      "stage_note": "stepping up behind Aiko",
+      "ja": "すみません、割り込みます。ここでスマホの充電器は売ってますか？",
+      "variants": [
+        "Do you sell phone chargers?"
+      ]
+    },
+    {
+      "index": 5,
+      "speaker_id": "s2",
+      "text": "We do! There are two left in the box by the magazines.",
+      "stage_note": "gesturing near the rack",
+      "ja": "はい、ありますよ！雑誌の横の箱にあと2個です。",
+      "variants": []
+    },
+    {
+      "index": 6,
+      "speaker_id": "s3",
+      "text": "Great, I'll go look now. I've checked three stores already today.",
+      "stage_note": "heading for the magazines",
+      "ja": "やった、見に行きます。今日もう三店見たんですけど。",
+      "variants": []
+    },
+    {
+      "index": 7,
+      "speaker_id": "s1",
+      "text": "Good luck finding one! I'm almost done anyway, so no rush.",
+      "stage_note": "smiling at Sora",
+      "ja": "見つかるといいですね。私はもうすぐ終わるので、急がなくて大丈夫ですよ。",
+      "variants": [
+        "No worries, take your time!"
+      ]
+    },
+    {
+      "index": 8,
+      "speaker_id": "s3",
+      "text": "Thanks! You're too kind. I promise I'll be really quick.",
+      "stage_note": "placing items on the counter",
+      "ja": "ありがとうございます。気がききますね。すぐ済ませますね。",
+      "variants": []
+    },
+    {
+      "index": 9,
+      "speaker_id": "s2",
+      "text": "Alright, that's one sandwich and a coffee. Eleven twenty in total.",
+      "stage_note": "keying items into the register",
+      "ja": "はい、サンドイッチ1つとコーヒーですね。合計1120円になります。",
+      "variants": []
+    },
+    {
+      "index": 10,
+      "speaker_id": "s1",
+      "text": "Here's my card. Thank you so much, you saved my morning!",
+      "stage_note": "handing over the card",
+      "ja": "カードでお願いします。ほんと助かりました、朝から救われました！",
+      "variants": [
+        "Thanks, you saved my morning!"
+      ]
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "sandwiches",
+      "meaning_ja": "サンドイッチ"
+    },
+    {
+      "word": "warm one up",
+      "meaning_ja": "（食べ物を）温める"
+    },
+    {
+      "word": "egg salad",
+      "meaning_ja": "タマゴサラダ"
+    },
+    {
+      "word": "black",
+      "meaning_ja": "（コーヒーを）ブラックで"
+    },
+    {
+      "word": "interrupt",
+      "meaning_ja": "（会話・行列に）割り込む"
+    },
+    {
+      "word": "chargers",
+      "meaning_ja": "充電器"
+    },
+    {
+      "word": "magazines",
+      "meaning_ja": "雑誌"
+    },
+    {
+      "word": "no rush",
+      "meaning_ja": "急がなくていいですよ"
+    },
+    {
+      "word": "in total",
+      "meaning_ja": "合計で"
+    }
+  ]
+}

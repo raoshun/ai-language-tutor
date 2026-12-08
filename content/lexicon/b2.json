@@ -1,0 +1,5123 @@
+[
+  {
+    "word": "ability",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "ability",
+    "inflections": [
+      "ability",
+      "abilities"
+    ],
+    "countable": true
+  },
+  {
+    "word": "absorb",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "absorb",
+    "inflections": [
+      "absorb",
+      "absorbs",
+      "absorbed",
+      "absorbing"
+    ]
+  },
+  {
+    "word": "accidentally",
+    "pos": [
+      "adverb"
+    ],
+    "lemma": "accidentally"
+  },
+  {
+    "word": "accurate",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "accurate"
+  },
+  {
+    "word": "achievement",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "achievement",
+    "inflections": [
+      "achievement",
+      "achievements"
+    ],
+    "countable": true
+  },
+  {
+    "word": "actual",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "actual"
+  },
+  {
+    "word": "address",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "address",
+    "inflections": [
+      "address",
+      "addresses"
+    ],
+    "countable": true
+  },
+  {
+    "word": "administration",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "administration",
+    "inflections": [
+      "administration",
+      "administrations"
+    ],
+    "countable": true
+  },
+  {
+    "word": "adult",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "adult",
+    "inflections": [
+      "adult",
+      "adults"
+    ],
+    "countable": true
+  },
+  {
+    "word": "adventure",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "adventure",
+    "inflections": [
+      "adventure",
+      "adventures"
+    ],
+    "countable": true
+  },
+  {
+    "word": "affect",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "affect",
+    "inflections": [
+      "affect",
+      "affects",
+      "affected",
+      "affecting"
+    ]
+  },
+  {
+    "word": "agreement",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "agreement",
+    "inflections": [
+      "agreement",
+      "agreements"
+    ],
+    "countable": true
+  },
+  {
+    "word": "alarm",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "alarm",
+    "inflections": [
+      "alarm",
+      "alarms"
+    ],
+    "countable": true
+  },
+  {
+    "word": "alternative",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "alternative",
+    "inflections": [
+      "alternative",
+      "alternatives"
+    ],
+    "countable": true
+  },
+  {
+    "word": "amount",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "amount",
+    "inflections": [
+      "amount",
+      "amounts"
+    ],
+    "countable": true
+  },
+  {
+    "word": "ancient",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "ancient"
+  },
+  {
+    "word": "annoy",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "annoy",
+    "inflections": [
+      "annoy",
+      "annoys",
+      "annoyed",
+      "annoying"
+    ]
+  },
+  {
+    "word": "apologize",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "apologize",
+    "inflections": [
+      "apologize",
+      "apologizes",
+      "apologized"
+    ]
+  },
+  {
+    "word": "appearance",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "appearance",
+    "inflections": [
+      "appearance",
+      "appearances"
+    ],
+    "countable": true
+  },
+  {
+    "word": "appropriate",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "appropriate"
+  },
+  {
+    "word": "artificial",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "artificial"
+  },
+  {
+    "word": "assess",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "assess",
+    "inflections": [
+      "assess",
+      "assesses",
+      "assessed",
+      "assessing"
+    ]
+  },
+  {
+    "word": "association",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "association",
+    "inflections": [
+      "association",
+      "associations"
+    ],
+    "countable": true
+  },
+  {
+    "word": "attach",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "attach",
+    "inflections": [
+      "attach",
+      "attaches",
+      "attached",
+      "attaching"
+    ]
+  },
+  {
+    "word": "attend",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "attend",
+    "inflections": [
+      "attend",
+      "attends",
+      "attended",
+      "attending"
+    ]
+  },
+  {
+    "word": "audience",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "audience",
+    "inflections": [
+      "audience",
+      "audiences"
+    ],
+    "countable": true
+  },
+  {
+    "word": "average",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "average",
+    "inflections": [
+      "average",
+      "averages"
+    ],
+    "countable": true
+  },
+  {
+    "word": "badly",
+    "pos": [
+      "adverb"
+    ],
+    "lemma": "badly"
+  },
+  {
+    "word": "ban",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "ban",
+    "inflections": [
+      "ban",
+      "bans",
+      "banned",
+      "banning"
+    ],
+    "countable": true
+  },
+  {
+    "word": "barely",
+    "pos": [
+      "adverb"
+    ],
+    "lemma": "barely"
+  },
+  {
+    "word": "battery",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "battery",
+    "inflections": [
+      "battery",
+      "batteries"
+    ],
+    "countable": true
+  },
+  {
+    "word": "belief",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "belief",
+    "inflections": [
+      "belief",
+      "beliefs"
+    ],
+    "countable": true
+  },
+  {
+    "word": "bend",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "bend",
+    "inflections": [
+      "bend",
+      "bends",
+      "bent"
+    ]
+  },
+  {
+    "word": "bite",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "bite",
+    "inflections": [
+      "bite",
+      "bites",
+      "bit",
+      "bitten"
+    ],
+    "countable": true
+  },
+  {
+    "word": "blanket",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "blanket",
+    "inflections": [
+      "blanket",
+      "blankets"
+    ],
+    "countable": true
+  },
+  {
+    "word": "blow",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "blow",
+    "inflections": [
+      "blow",
+      "blows",
+      "blew",
+      "blown"
+    ]
+  },
+  {
+    "word": "bomb",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "bomb",
+    "inflections": [
+      "bomb",
+      "bombs"
+    ],
+    "countable": true
+  },
+  {
+    "word": "border",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "border",
+    "inflections": [
+      "border",
+      "borders"
+    ],
+    "countable": true
+  },
+  {
+    "word": "bow",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "bow",
+    "inflections": [
+      "bow",
+      "bows",
+      "bowed",
+      "bowing"
+    ]
+  },
+  {
+    "word": "bride",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "bride",
+    "inflections": [
+      "bride",
+      "brides"
+    ],
+    "countable": true
+  },
+  {
+    "word": "broad",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "broad"
+  },
+  {
+    "word": "brush",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "brush",
+    "inflections": [
+      "brush",
+      "brushes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "bush",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "bush",
+    "inflections": [
+      "bush",
+      "bushes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "campaign",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "campaign",
+    "inflections": [
+      "campaign",
+      "campaigns"
+    ],
+    "countable": true
+  },
+  {
+    "word": "capital",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "capital",
+    "inflections": [
+      "capital",
+      "capitals"
+    ],
+    "countable": true
+  },
+  {
+    "word": "cash",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "cash",
+    "inflections": [
+      "cash",
+      "cashes"
+    ],
+    "countable": false
+  },
+  {
+    "word": "ceremony",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "ceremony",
+    "inflections": [
+      "ceremony",
+      "ceremonies"
+    ],
+    "countable": true
+  },
+  {
+    "word": "challenge",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "challenge",
+    "inflections": [
+      "challenge",
+      "challenges"
+    ],
+    "countable": true
+  },
+  {
+    "word": "chapter",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "chapter",
+    "inflections": [
+      "chapter",
+      "chapters"
+    ],
+    "countable": true
+  },
+  {
+    "word": "chart",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "chart",
+    "inflections": [
+      "chart",
+      "charts"
+    ],
+    "countable": true
+  },
+  {
+    "word": "cheat",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "cheat",
+    "inflections": [
+      "cheat",
+      "cheats",
+      "cheated",
+      "cheating"
+    ]
+  },
+  {
+    "word": "chest",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "chest",
+    "inflections": [
+      "chest",
+      "chests"
+    ],
+    "countable": true
+  },
+  {
+    "word": "childhood",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "childhood",
+    "inflections": [
+      "childhood",
+      "childhoods"
+    ],
+    "countable": true
+  },
+  {
+    "word": "chorus",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "chorus",
+    "inflections": [
+      "chorus",
+      "choruses"
+    ],
+    "countable": true
+  },
+  {
+    "word": "clarify",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "clarify",
+    "inflections": [
+      "clarify",
+      "clarifies",
+      "clarified"
+    ]
+  },
+  {
+    "word": "client",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "client",
+    "inflections": [
+      "client",
+      "clients"
+    ],
+    "countable": true
+  },
+  {
+    "word": "clothing",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "clothing",
+    "inflections": [
+      "clothing",
+      "clothings"
+    ],
+    "countable": false
+  },
+  {
+    "word": "coal",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "coal",
+    "inflections": [
+      "coal",
+      "coals"
+    ],
+    "countable": true
+  },
+  {
+    "word": "coin",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "coin",
+    "inflections": [
+      "coin",
+      "coins"
+    ],
+    "countable": true
+  },
+  {
+    "word": "collection",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "collection",
+    "inflections": [
+      "collection",
+      "collections"
+    ],
+    "countable": true
+  },
+  {
+    "word": "column",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "column",
+    "inflections": [
+      "column",
+      "columns"
+    ],
+    "countable": true
+  },
+  {
+    "word": "comfort",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "comfort",
+    "inflections": [
+      "comfort",
+      "comforts"
+    ],
+    "countable": true
+  },
+  {
+    "word": "commercial",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "commercial",
+    "inflections": [
+      "commercial",
+      "commercials"
+    ],
+    "countable": true
+  },
+  {
+    "word": "committee",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "committee",
+    "inflections": [
+      "committee",
+      "committees"
+    ],
+    "countable": true
+  },
+  {
+    "word": "comparison",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "comparison",
+    "inflections": [
+      "comparison",
+      "comparisons"
+    ],
+    "countable": true
+  },
+  {
+    "word": "competition",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "competition",
+    "inflections": [
+      "competition",
+      "competitions"
+    ],
+    "countable": true
+  },
+  {
+    "word": "compromise",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "compromise",
+    "inflections": [
+      "compromise",
+      "compromises"
+    ],
+    "countable": true
+  },
+  {
+    "word": "concern",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "concern",
+    "inflections": [
+      "concern",
+      "concerns"
+    ],
+    "countable": true
+  },
+  {
+    "word": "confidence",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "confidence",
+    "inflections": [
+      "confidence",
+      "confidences"
+    ],
+    "countable": true
+  },
+  {
+    "word": "confront",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "confront",
+    "inflections": [
+      "confront",
+      "confronts",
+      "confronted",
+      "confronting"
+    ]
+  },
+  {
+    "word": "conscious",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "conscious"
+  },
+  {
+    "word": "consider",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "consider",
+    "inflections": [
+      "consider",
+      "considers",
+      "considered",
+      "considering"
+    ]
+  },
+  {
+    "word": "constant",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "constant"
+  },
+  {
+    "word": "consumer",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "consumer",
+    "inflections": [
+      "consumer",
+      "consumers"
+    ],
+    "countable": true
+  },
+  {
+    "word": "continent",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "continent",
+    "inflections": [
+      "continent",
+      "continents"
+    ],
+    "countable": true
+  },
+  {
+    "word": "contribute",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "contribute",
+    "inflections": [
+      "contribute",
+      "contributes",
+      "contributed",
+      "contributing"
+    ]
+  },
+  {
+    "word": "conversation",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "conversation",
+    "inflections": [
+      "conversation",
+      "conversations"
+    ],
+    "countable": true
+  },
+  {
+    "word": "cooperate",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "cooperate",
+    "inflections": [
+      "cooperate",
+      "cooperates",
+      "cooperated",
+      "cooperating"
+    ]
+  },
+  {
+    "word": "corn",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "corn",
+    "inflections": [
+      "corn",
+      "corns"
+    ],
+    "countable": true
+  },
+  {
+    "word": "crazy",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "crazy"
+  },
+  {
+    "word": "credit",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "credit",
+    "inflections": [
+      "credit",
+      "credits"
+    ],
+    "countable": true
+  },
+  {
+    "word": "criminal",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "criminal",
+    "inflections": [
+      "criminal",
+      "criminals"
+    ],
+    "countable": true
+  },
+  {
+    "word": "criterion",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "criterion",
+    "inflections": [
+      "criterion",
+      "criteria"
+    ],
+    "countable": true
+  },
+  {
+    "word": "crown",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "crown",
+    "inflections": [
+      "crown",
+      "crowns"
+    ],
+    "countable": true
+  },
+  {
+    "word": "cultivate",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "cultivate",
+    "inflections": [
+      "cultivate",
+      "cultivates",
+      "cultivated",
+      "cultivating"
+    ]
+  },
+  {
+    "word": "decade",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "decade",
+    "inflections": [
+      "decade",
+      "decades"
+    ],
+    "countable": true
+  },
+  {
+    "word": "define",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "define",
+    "inflections": [
+      "define",
+      "defines",
+      "defined",
+      "defining"
+    ]
+  },
+  {
+    "word": "delete",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "delete",
+    "inflections": [
+      "delete",
+      "deletes",
+      "deleted",
+      "deleting"
+    ]
+  },
+  {
+    "word": "deliver",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "deliver",
+    "inflections": [
+      "deliver",
+      "delivers",
+      "delivered",
+      "delivering"
+    ]
+  },
+  {
+    "word": "demonstrate",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "demonstrate",
+    "inflections": [
+      "demonstrate",
+      "demonstrates",
+      "demonstrated",
+      "demonstrating"
+    ]
+  },
+  {
+    "word": "deposit",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "deposit",
+    "inflections": [
+      "deposit",
+      "deposits"
+    ],
+    "countable": true
+  },
+  {
+    "word": "descend",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "descend",
+    "inflections": [
+      "descend",
+      "descends",
+      "descended",
+      "descending"
+    ]
+  },
+  {
+    "word": "desire",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "desire",
+    "inflections": [
+      "desire",
+      "desires"
+    ],
+    "countable": true
+  },
+  {
+    "word": "detect",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "detect",
+    "inflections": [
+      "detect",
+      "detects",
+      "detected",
+      "detecting"
+    ]
+  },
+  {
+    "word": "dialogue",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "dialogue",
+    "inflections": [
+      "dialogue",
+      "dialogues"
+    ],
+    "countable": true
+  },
+  {
+    "word": "dig",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "dig",
+    "inflections": [
+      "dig",
+      "digs",
+      "dug"
+    ]
+  },
+  {
+    "word": "disagree",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "disagree",
+    "inflections": [
+      "disagree",
+      "disagrees",
+      "disagreed",
+      "disagreeing"
+    ]
+  },
+  {
+    "word": "disaster",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "disaster",
+    "inflections": [
+      "disaster",
+      "disasters"
+    ],
+    "countable": true
+  },
+  {
+    "word": "discourage",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "discourage",
+    "inflections": [
+      "discourage",
+      "discourages",
+      "discouraged",
+      "discouraging"
+    ]
+  },
+  {
+    "word": "distance",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "distance",
+    "inflections": [
+      "distance",
+      "distances"
+    ],
+    "countable": true
+  },
+  {
+    "word": "distinguish",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "distinguish",
+    "inflections": [
+      "distinguish",
+      "distinguishes",
+      "distinguished",
+      "distinguishing"
+    ]
+  },
+  {
+    "word": "disturb",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "disturb",
+    "inflections": [
+      "disturb",
+      "disturbs",
+      "disturbed",
+      "disturbing"
+    ]
+  },
+  {
+    "word": "donate",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "donate",
+    "inflections": [
+      "donate",
+      "donates",
+      "donated",
+      "donating"
+    ]
+  },
+  {
+    "word": "draft",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "draft",
+    "inflections": [
+      "draft",
+      "drafts"
+    ],
+    "countable": true
+  },
+  {
+    "word": "dream",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "dream",
+    "inflections": [
+      "dream",
+      "dreams",
+      "dreamt"
+    ],
+    "countable": true
+  },
+  {
+    "word": "drum",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "drum",
+    "inflections": [
+      "drum",
+      "drums"
+    ],
+    "countable": true
+  },
+  {
+    "word": "dust",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "dust",
+    "inflections": [
+      "dust",
+      "dusts"
+    ],
+    "countable": true
+  },
+  {
+    "word": "earthquake",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "earthquake",
+    "inflections": [
+      "earthquake",
+      "earthquakes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "editor",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "editor",
+    "inflections": [
+      "editor",
+      "editors"
+    ],
+    "countable": true
+  },
+  {
+    "word": "effort",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "effort",
+    "inflections": [
+      "effort",
+      "efforts"
+    ],
+    "countable": true
+  },
+  {
+    "word": "electric",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "electric"
+  },
+  {
+    "word": "eliminate",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "eliminate",
+    "inflections": [
+      "eliminate",
+      "eliminates",
+      "eliminated",
+      "eliminating"
+    ]
+  },
+  {
+    "word": "emotion",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "emotion",
+    "inflections": [
+      "emotion",
+      "emotions"
+    ],
+    "countable": true
+  },
+  {
+    "word": "empire",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "empire",
+    "inflections": [
+      "empire",
+      "empires"
+    ],
+    "countable": true
+  },
+  {
+    "word": "encounter",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "encounter",
+    "inflections": [
+      "encounter",
+      "encounters"
+    ],
+    "countable": true
+  },
+  {
+    "word": "energy",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "energy",
+    "inflections": [
+      "energy",
+      "energies"
+    ],
+    "countable": true
+  },
+  {
+    "word": "enhance",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "enhance",
+    "inflections": [
+      "enhance",
+      "enhances",
+      "enhanced",
+      "enhancing"
+    ]
+  },
+  {
+    "word": "ensure",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "ensure",
+    "inflections": [
+      "ensure",
+      "ensures",
+      "ensured",
+      "ensuring"
+    ]
+  },
+  {
+    "word": "envelope",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "envelope",
+    "inflections": [
+      "envelope",
+      "envelopes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "escape",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "escape",
+    "inflections": [
+      "escape",
+      "escapes",
+      "escaped",
+      "escaping"
+    ]
+  },
+  {
+    "word": "evaluate",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "evaluate",
+    "inflections": [
+      "evaluate",
+      "evaluates",
+      "evaluated",
+      "evaluating"
+    ]
+  },
+  {
+    "word": "exam",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "exam",
+    "inflections": [
+      "exam",
+      "exams"
+    ],
+    "countable": true
+  },
+  {
+    "word": "excellent",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "excellent"
+  },
+  {
+    "word": "excite",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "excite",
+    "inflections": [
+      "excite",
+      "excites",
+      "excited",
+      "exciting"
+    ]
+  },
+  {
+    "word": "exist",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "exist",
+    "inflections": [
+      "exist",
+      "exists",
+      "existed",
+      "existing"
+    ]
+  },
+  {
+    "word": "explode",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "explode",
+    "inflections": [
+      "explode",
+      "explodes",
+      "exploded",
+      "exploding"
+    ]
+  },
+  {
+    "word": "extend",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "extend",
+    "inflections": [
+      "extend",
+      "extends",
+      "extended",
+      "extending"
+    ]
+  },
+  {
+    "word": "extreme",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "extreme"
+  },
+  {
+    "word": "fake",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "fake"
+  },
+  {
+    "word": "fan",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "fan",
+    "inflections": [
+      "fan",
+      "fans"
+    ],
+    "countable": true
+  },
+  {
+    "word": "fatal",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "fatal"
+  },
+  {
+    "word": "feature",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "feature",
+    "inflections": [
+      "feature",
+      "features"
+    ],
+    "countable": true
+  },
+  {
+    "word": "feedback",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "feedback",
+    "inflections": [
+      "feedback",
+      "feedbacks"
+    ],
+    "countable": false
+  },
+  {
+    "word": "figure",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "figure",
+    "inflections": [
+      "figure",
+      "figures"
+    ],
+    "countable": true
+  },
+  {
+    "word": "financial",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "financial"
+  },
+  {
+    "word": "firm",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "firm",
+    "inflections": [
+      "firm",
+      "firms"
+    ],
+    "countable": true
+  },
+  {
+    "word": "flee",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "flee",
+    "inflections": [
+      "flee",
+      "flees",
+      "fled"
+    ]
+  },
+  {
+    "word": "flood",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "flood",
+    "inflections": [
+      "flood",
+      "floods"
+    ],
+    "countable": true
+  },
+  {
+    "word": "flower",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "flower",
+    "inflections": [
+      "flower",
+      "flowers"
+    ],
+    "countable": true
+  },
+  {
+    "word": "fond",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "fond"
+  },
+  {
+    "word": "force",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "force",
+    "inflections": [
+      "force",
+      "forces"
+    ],
+    "countable": true
+  },
+  {
+    "word": "forest",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "forest",
+    "inflections": [
+      "forest",
+      "forests"
+    ],
+    "countable": true
+  },
+  {
+    "word": "formal",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "formal"
+  },
+  {
+    "word": "foundation",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "foundation",
+    "inflections": [
+      "foundation",
+      "foundations"
+    ],
+    "countable": true
+  },
+  {
+    "word": "freeze",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "freeze",
+    "inflections": [
+      "freeze",
+      "freezes",
+      "froze",
+      "frozen"
+    ]
+  },
+  {
+    "word": "frighten",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "frighten",
+    "inflections": [
+      "frighten",
+      "frightens",
+      "frightened",
+      "frightening"
+    ]
+  },
+  {
+    "word": "furniture",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "furniture",
+    "inflections": [
+      "furniture",
+      "furnitures"
+    ],
+    "countable": false
+  },
+  {
+    "word": "gap",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "gap",
+    "inflections": [
+      "gap",
+      "gaps"
+    ],
+    "countable": true
+  },
+  {
+    "word": "gender",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "gender",
+    "inflections": [
+      "gender",
+      "genders"
+    ],
+    "countable": true
+  },
+  {
+    "word": "gentle",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "gentle"
+  },
+  {
+    "word": "giant",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "giant",
+    "inflections": [
+      "giant",
+      "giants"
+    ],
+    "countable": true
+  },
+  {
+    "word": "glove",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "glove",
+    "inflections": [
+      "glove",
+      "gloves"
+    ],
+    "countable": true
+  },
+  {
+    "word": "govern",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "govern",
+    "inflections": [
+      "govern",
+      "governs",
+      "governed",
+      "governing"
+    ]
+  },
+  {
+    "word": "grasp",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "grasp",
+    "inflections": [
+      "grasp",
+      "grasps",
+      "grasped",
+      "grasping"
+    ]
+  },
+  {
+    "word": "groceries",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "groceries",
+    "inflections": [
+      "groceries",
+      "grocerieses"
+    ],
+    "countable": true
+  },
+  {
+    "word": "guard",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "guard",
+    "inflections": [
+      "guard",
+      "guards"
+    ],
+    "countable": true
+  },
+  {
+    "word": "handle",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "handle",
+    "inflections": [
+      "handle",
+      "handles",
+      "handled",
+      "handling"
+    ]
+  },
+  {
+    "word": "harvest",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "harvest",
+    "inflections": [
+      "harvest",
+      "harvests"
+    ],
+    "countable": true
+  },
+  {
+    "word": "heal",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "heal",
+    "inflections": [
+      "heal",
+      "heals",
+      "healed",
+      "healing"
+    ]
+  },
+  {
+    "word": "heel",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "heel",
+    "inflections": [
+      "heel",
+      "heels"
+    ],
+    "countable": true
+  },
+  {
+    "word": "heritage",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "heritage",
+    "inflections": [
+      "heritage",
+      "heritages"
+    ],
+    "countable": false
+  },
+  {
+    "word": "highway",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "highway",
+    "inflections": [
+      "highway",
+      "highways"
+    ],
+    "countable": true
+  },
+  {
+    "word": "hire",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "hire",
+    "inflections": [
+      "hire",
+      "hires",
+      "hired",
+      "hiring"
+    ]
+  },
+  {
+    "word": "honest",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "honest"
+  },
+  {
+    "word": "horn",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "horn",
+    "inflections": [
+      "horn",
+      "horns"
+    ],
+    "countable": true
+  },
+  {
+    "word": "humor",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "humor",
+    "inflections": [
+      "humor",
+      "humors"
+    ],
+    "countable": true
+  },
+  {
+    "word": "ideal",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "ideal",
+    "inflections": [
+      "ideal",
+      "ideals"
+    ],
+    "countable": true
+  },
+  {
+    "word": "illegal",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "illegal"
+  },
+  {
+    "word": "image",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "image",
+    "inflections": [
+      "image",
+      "images"
+    ],
+    "countable": true
+  },
+  {
+    "word": "import",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "import",
+    "inflections": [
+      "import",
+      "imports",
+      "imported",
+      "importing"
+    ]
+  },
+  {
+    "word": "inch",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "inch",
+    "inflections": [
+      "inch",
+      "inches"
+    ],
+    "countable": true
+  },
+  {
+    "word": "index",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "index",
+    "inflections": [
+      "index",
+      "indexes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "indoor",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "indoor"
+  },
+  {
+    "word": "inflate",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "inflate",
+    "inflections": [
+      "inflate",
+      "inflates",
+      "inflated",
+      "inflating"
+    ]
+  },
+  {
+    "word": "informal",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "informal"
+  },
+  {
+    "word": "initiative",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "initiative",
+    "inflections": [
+      "initiative",
+      "initiatives"
+    ],
+    "countable": true
+  },
+  {
+    "word": "insist",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "insist",
+    "inflections": [
+      "insist",
+      "insists",
+      "insisted",
+      "insisting"
+    ]
+  },
+  {
+    "word": "install",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "install",
+    "inflections": [
+      "install",
+      "installs",
+      "installed",
+      "installing"
+    ]
+  },
+  {
+    "word": "institution",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "institution",
+    "inflections": [
+      "institution",
+      "institutions"
+    ],
+    "countable": true
+  },
+  {
+    "word": "insurance",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "insurance",
+    "inflections": [
+      "insurance",
+      "insurances"
+    ],
+    "countable": true
+  },
+  {
+    "word": "intense",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "intense"
+  },
+  {
+    "word": "internal",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "internal"
+  },
+  {
+    "word": "introduce",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "introduce",
+    "inflections": [
+      "introduce",
+      "introduces",
+      "introduced",
+      "introducing"
+    ]
+  },
+  {
+    "word": "invest",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "invest",
+    "inflections": [
+      "invest",
+      "invests",
+      "invested",
+      "investing"
+    ]
+  },
+  {
+    "word": "iron",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "iron",
+    "inflections": [
+      "iron",
+      "irons"
+    ],
+    "countable": true
+  },
+  {
+    "word": "item",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "item",
+    "inflections": [
+      "item",
+      "items"
+    ],
+    "countable": true
+  },
+  {
+    "word": "jaw",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "jaw",
+    "inflections": [
+      "jaw",
+      "jaws"
+    ],
+    "countable": true
+  },
+  {
+    "word": "joint",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "joint",
+    "inflections": [
+      "joint",
+      "joints"
+    ],
+    "countable": true
+  },
+  {
+    "word": "joy",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "joy",
+    "inflections": [
+      "joy",
+      "joys"
+    ],
+    "countable": true
+  },
+  {
+    "word": "knee",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "knee",
+    "inflections": [
+      "knee",
+      "knees"
+    ],
+    "countable": true
+  },
+  {
+    "word": "knit",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "knit",
+    "inflections": [
+      "knit",
+      "knits",
+      "knitted"
+    ]
+  },
+  {
+    "word": "knot",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "knot",
+    "inflections": [
+      "knot",
+      "knots"
+    ],
+    "countable": true
+  },
+  {
+    "word": "lady",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "lady",
+    "inflections": [
+      "lady",
+      "ladies"
+    ],
+    "countable": true
+  },
+  {
+    "word": "laser",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "laser",
+    "inflections": [
+      "laser",
+      "lasers"
+    ],
+    "countable": true
+  },
+  {
+    "word": "layer",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "layer",
+    "inflections": [
+      "layer",
+      "layers"
+    ],
+    "countable": true
+  },
+  {
+    "word": "lean",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "lean",
+    "inflections": [
+      "lean",
+      "leans",
+      "leaned",
+      "leaning"
+    ]
+  },
+  {
+    "word": "leisure",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "leisure",
+    "inflections": [
+      "leisure",
+      "leisures"
+    ],
+    "countable": false
+  },
+  {
+    "word": "license",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "license",
+    "inflections": [
+      "license",
+      "licenses"
+    ],
+    "countable": true
+  },
+  {
+    "word": "limit",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "limit",
+    "inflections": [
+      "limit",
+      "limits"
+    ],
+    "countable": true
+  },
+  {
+    "word": "liquid",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "liquid",
+    "inflections": [
+      "liquid",
+      "liquids"
+    ],
+    "countable": true
+  },
+  {
+    "word": "litter",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "litter",
+    "inflections": [
+      "litter",
+      "litters"
+    ],
+    "countable": true
+  },
+  {
+    "word": "loaf",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "loaf",
+    "inflections": [
+      "loaf",
+      "loaves"
+    ],
+    "countable": true
+  },
+  {
+    "word": "loft",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "loft",
+    "inflections": [
+      "loft",
+      "lofts"
+    ],
+    "countable": true
+  },
+  {
+    "word": "lord",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "lord",
+    "inflections": [
+      "lord",
+      "lords"
+    ],
+    "countable": true
+  },
+  {
+    "word": "luxury",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "luxury",
+    "inflections": [
+      "luxury",
+      "luxuries"
+    ],
+    "countable": true
+  },
+  {
+    "word": "major",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "major"
+  },
+  {
+    "word": "manner",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "manner",
+    "inflections": [
+      "manner",
+      "manners"
+    ],
+    "countable": true
+  },
+  {
+    "word": "march",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "march",
+    "inflections": [
+      "march",
+      "marches",
+      "marched",
+      "marching"
+    ]
+  },
+  {
+    "word": "marriage",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "marriage",
+    "inflections": [
+      "marriage",
+      "marriages"
+    ],
+    "countable": true
+  },
+  {
+    "word": "master",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "master",
+    "inflections": [
+      "master",
+      "masters"
+    ],
+    "countable": true
+  },
+  {
+    "word": "mathematics",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "mathematics",
+    "inflections": [
+      "mathematics",
+      "mathematicses"
+    ],
+    "countable": false
+  },
+  {
+    "word": "maximum",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "maximum",
+    "inflections": [
+      "maximum",
+      "maximums"
+    ],
+    "countable": true
+  },
+  {
+    "word": "media",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "media",
+    "inflections": [
+      "media",
+      "medias"
+    ],
+    "countable": false
+  },
+  {
+    "word": "medium",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "medium",
+    "inflections": [
+      "medium",
+      "media"
+    ],
+    "countable": true
+  },
+  {
+    "word": "mentor",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "mentor",
+    "inflections": [
+      "mentor",
+      "mentors"
+    ],
+    "countable": true
+  },
+  {
+    "word": "mere",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "mere"
+  },
+  {
+    "word": "midnight",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "midnight",
+    "inflections": [
+      "midnight",
+      "midnights"
+    ],
+    "countable": true
+  },
+  {
+    "word": "million",
+    "pos": [
+      "numeral"
+    ],
+    "lemma": "million"
+  },
+  {
+    "word": "minister",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "minister",
+    "inflections": [
+      "minister",
+      "ministers"
+    ],
+    "countable": true
+  },
+  {
+    "word": "mix",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "mix",
+    "inflections": [
+      "mix",
+      "mixes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "moist",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "moist"
+  },
+  {
+    "word": "monkey",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "monkey",
+    "inflections": [
+      "monkey",
+      "monkeys"
+    ],
+    "countable": true
+  },
+  {
+    "word": "moral",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "moral"
+  },
+  {
+    "word": "motivate",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "motivate",
+    "inflections": [
+      "motivate",
+      "motivates",
+      "motivated",
+      "motivating"
+    ]
+  },
+  {
+    "word": "mud",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "mud",
+    "inflections": [
+      "mud",
+      "muds"
+    ],
+    "countable": true
+  },
+  {
+    "word": "muscle",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "muscle",
+    "inflections": [
+      "muscle",
+      "muscles"
+    ],
+    "countable": true
+  },
+  {
+    "word": "myth",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "myth",
+    "inflections": [
+      "myth",
+      "myths"
+    ],
+    "countable": true
+  },
+  {
+    "word": "nation",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "nation",
+    "inflections": [
+      "nation",
+      "nations"
+    ],
+    "countable": true
+  },
+  {
+    "word": "navy",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "navy",
+    "inflections": [
+      "navy",
+      "navies"
+    ],
+    "countable": true
+  },
+  {
+    "word": "negative",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "negative"
+  },
+  {
+    "word": "nest",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "nest",
+    "inflections": [
+      "nest",
+      "nests"
+    ],
+    "countable": true
+  },
+  {
+    "word": "niece",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "niece",
+    "inflections": [
+      "niece",
+      "nieces"
+    ],
+    "countable": true
+  },
+  {
+    "word": "norm",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "norm",
+    "inflections": [
+      "norm",
+      "norms"
+    ],
+    "countable": true
+  },
+  {
+    "word": "nowhere",
+    "pos": [
+      "adverb"
+    ],
+    "lemma": "nowhere"
+  },
+  {
+    "word": "obey",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "obey",
+    "inflections": [
+      "obey",
+      "obeys",
+      "obeyed",
+      "obeying"
+    ]
+  },
+  {
+    "word": "obtain",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "obtain",
+    "inflections": [
+      "obtain",
+      "obtains",
+      "obtained",
+      "obtaining"
+    ]
+  },
+  {
+    "word": "occur",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "occur",
+    "inflections": [
+      "occur",
+      "occurs",
+      "occurred",
+      "occurring"
+    ]
+  },
+  {
+    "word": "officer",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "officer",
+    "inflections": [
+      "officer",
+      "officers"
+    ],
+    "countable": true
+  },
+  {
+    "word": "operate",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "operate",
+    "inflections": [
+      "operate",
+      "operates",
+      "operated",
+      "operating"
+    ]
+  },
+  {
+    "word": "orbit",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "orbit",
+    "inflections": [
+      "orbit",
+      "orbits"
+    ],
+    "countable": true
+  },
+  {
+    "word": "ought",
+    "pos": [
+      "modal"
+    ],
+    "lemma": "ought"
+  },
+  {
+    "word": "outcome",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "outcome",
+    "inflections": [
+      "outcome",
+      "outcomes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "overcome",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "overcome",
+    "inflections": [
+      "overcome",
+      "overcomes",
+      "overcame"
+    ]
+  },
+  {
+    "word": "owl",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "owl",
+    "inflections": [
+      "owl",
+      "owls"
+    ],
+    "countable": true
+  },
+  {
+    "word": "pace",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "pace",
+    "inflections": [
+      "pace",
+      "paces"
+    ],
+    "countable": true
+  },
+  {
+    "word": "painful",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "painful"
+  },
+  {
+    "word": "panic",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "panic",
+    "inflections": [
+      "panic",
+      "panics",
+      "panicked"
+    ],
+    "countable": true
+  },
+  {
+    "word": "partial",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "partial"
+  },
+  {
+    "word": "partly",
+    "pos": [
+      "adverb"
+    ],
+    "lemma": "partly"
+  },
+  {
+    "word": "pattern",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "pattern",
+    "inflections": [
+      "pattern",
+      "patterns"
+    ],
+    "countable": true
+  },
+  {
+    "word": "peel",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "peel",
+    "inflections": [
+      "peel",
+      "peels",
+      "peeled",
+      "peeling"
+    ]
+  },
+  {
+    "word": "per",
+    "pos": [
+      "preposition"
+    ],
+    "lemma": "per"
+  },
+  {
+    "word": "persuade",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "persuade",
+    "inflections": [
+      "persuade",
+      "persuades",
+      "persuaded",
+      "persuading"
+    ]
+  },
+  {
+    "word": "phenomenon",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "phenomenon",
+    "inflections": [
+      "phenomenon",
+      "phenomena"
+    ],
+    "countable": true
+  },
+  {
+    "word": "phrase",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "phrase",
+    "inflections": [
+      "phrase",
+      "phrases"
+    ],
+    "countable": true
+  },
+  {
+    "word": "piano",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "piano",
+    "inflections": [
+      "piano",
+      "pianos"
+    ],
+    "countable": true
+  },
+  {
+    "word": "pilot",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "pilot",
+    "inflections": [
+      "pilot",
+      "pilots"
+    ],
+    "countable": true
+  },
+  {
+    "word": "place",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "place",
+    "inflections": [
+      "place",
+      "places"
+    ],
+    "countable": true
+  },
+  {
+    "word": "pleasure",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "pleasure",
+    "inflections": [
+      "pleasure",
+      "pleasures"
+    ],
+    "countable": true
+  },
+  {
+    "word": "plug",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "plug",
+    "inflections": [
+      "plug",
+      "plugs"
+    ],
+    "countable": true
+  },
+  {
+    "word": "pole",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "pole",
+    "inflections": [
+      "pole",
+      "poles"
+    ],
+    "countable": true
+  },
+  {
+    "word": "pond",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "pond",
+    "inflections": [
+      "pond",
+      "ponds"
+    ],
+    "countable": true
+  },
+  {
+    "word": "port",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "port",
+    "inflections": [
+      "port",
+      "ports"
+    ],
+    "countable": true
+  },
+  {
+    "word": "possess",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "possess",
+    "inflections": [
+      "possess",
+      "possesses",
+      "possessed",
+      "possessing"
+    ]
+  },
+  {
+    "word": "pour",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "pour",
+    "inflections": [
+      "pour",
+      "pours",
+      "poured",
+      "pouring"
+    ]
+  },
+  {
+    "word": "practical",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "practical"
+  },
+  {
+    "word": "precaution",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "precaution",
+    "inflections": [
+      "precaution",
+      "precautions"
+    ],
+    "countable": true
+  },
+  {
+    "word": "pregnancy",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "pregnancy",
+    "inflections": [
+      "pregnancy",
+      "pregnancies"
+    ],
+    "countable": true
+  },
+  {
+    "word": "prescribe",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "prescribe",
+    "inflections": [
+      "prescribe",
+      "prescribes",
+      "prescribed",
+      "prescribing"
+    ]
+  },
+  {
+    "word": "pressure",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "pressure",
+    "inflections": [
+      "pressure",
+      "pressures"
+    ],
+    "countable": true
+  },
+  {
+    "word": "previously",
+    "pos": [
+      "adverb"
+    ],
+    "lemma": "previously"
+  },
+  {
+    "word": "priest",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "priest",
+    "inflections": [
+      "priest",
+      "priests"
+    ],
+    "countable": true
+  },
+  {
+    "word": "principal",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "principal"
+  },
+  {
+    "word": "prisoner",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "prisoner",
+    "inflections": [
+      "prisoner",
+      "prisoners"
+    ],
+    "countable": true
+  },
+  {
+    "word": "probable",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "probable"
+  },
+  {
+    "word": "professional",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "professional",
+    "inflections": [
+      "professional",
+      "professionals"
+    ],
+    "countable": true
+  },
+  {
+    "word": "profit",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "profit",
+    "inflections": [
+      "profit",
+      "profits"
+    ],
+    "countable": true
+  },
+  {
+    "word": "promote",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "promote",
+    "inflections": [
+      "promote",
+      "promotes",
+      "promoted",
+      "promoting"
+    ]
+  },
+  {
+    "word": "proper",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "proper"
+  },
+  {
+    "word": "proposal",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "proposal",
+    "inflections": [
+      "proposal",
+      "proposals"
+    ],
+    "countable": true
+  },
+  {
+    "word": "protest",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "protest",
+    "inflections": [
+      "protest",
+      "protests"
+    ],
+    "countable": true
+  },
+  {
+    "word": "provide",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "provide",
+    "inflections": [
+      "provide",
+      "provides",
+      "provided",
+      "providing"
+    ]
+  },
+  {
+    "word": "punch",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "punch",
+    "inflections": [
+      "punch",
+      "punches"
+    ],
+    "countable": true
+  },
+  {
+    "word": "qualification",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "qualification",
+    "inflections": [
+      "qualification",
+      "qualifications"
+    ],
+    "countable": true
+  },
+  {
+    "word": "quit",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "quit",
+    "inflections": [
+      "quit",
+      "quits",
+      "quitting"
+    ]
+  },
+  {
+    "word": "rack",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "rack",
+    "inflections": [
+      "rack",
+      "racks"
+    ],
+    "countable": true
+  },
+  {
+    "word": "radio",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "radio",
+    "inflections": [
+      "radio",
+      "radios"
+    ],
+    "countable": true
+  },
+  {
+    "word": "rainforest",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "rainforest",
+    "inflections": [
+      "rainforest",
+      "rainforests"
+    ],
+    "countable": true
+  },
+  {
+    "word": "random",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "random"
+  },
+  {
+    "word": "rapid",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "rapid"
+  },
+  {
+    "word": "rate",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "rate",
+    "inflections": [
+      "rate",
+      "rates"
+    ],
+    "countable": true
+  },
+  {
+    "word": "reception",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "reception",
+    "inflections": [
+      "reception",
+      "receptions"
+    ],
+    "countable": true
+  },
+  {
+    "word": "recognition",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "recognition",
+    "inflections": [
+      "recognition",
+      "recognitions"
+    ],
+    "countable": false
+  },
+  {
+    "word": "recorder",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "recorder",
+    "inflections": [
+      "recorder",
+      "recorders"
+    ],
+    "countable": true
+  },
+  {
+    "word": "refer",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "refer",
+    "inflections": [
+      "refer",
+      "refers",
+      "referred"
+    ]
+  },
+  {
+    "word": "region",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "region",
+    "inflections": [
+      "region",
+      "regions"
+    ],
+    "countable": true
+  },
+  {
+    "word": "regulation",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "regulation",
+    "inflections": [
+      "regulation",
+      "regulations"
+    ],
+    "countable": true
+  },
+  {
+    "word": "reject",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "reject",
+    "inflections": [
+      "reject",
+      "rejects",
+      "rejected",
+      "rejecting"
+    ]
+  },
+  {
+    "word": "relative",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "relative",
+    "inflections": [
+      "relative",
+      "relatives"
+    ],
+    "countable": true
+  },
+  {
+    "word": "religion",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "religion",
+    "inflections": [
+      "religion",
+      "religions"
+    ],
+    "countable": true
+  },
+  {
+    "word": "remedy",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "remedy",
+    "inflections": [
+      "remedy",
+      "remedies"
+    ],
+    "countable": true
+  },
+  {
+    "word": "rent",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "rent",
+    "inflections": [
+      "rent",
+      "rents"
+    ],
+    "countable": true
+  },
+  {
+    "word": "reputation",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "reputation",
+    "inflections": [
+      "reputation",
+      "reputations"
+    ],
+    "countable": true
+  },
+  {
+    "word": "rescue",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "rescue",
+    "inflections": [
+      "rescue",
+      "rescues"
+    ],
+    "countable": true
+  },
+  {
+    "word": "reserve",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "reserve",
+    "inflections": [
+      "reserve",
+      "reserves",
+      "reserved",
+      "reserving"
+    ]
+  },
+  {
+    "word": "resolve",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "resolve",
+    "inflections": [
+      "resolve",
+      "resolves",
+      "resolved",
+      "resolving"
+    ]
+  },
+  {
+    "word": "restore",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "restore",
+    "inflections": [
+      "restore",
+      "restores",
+      "restored",
+      "restoring"
+    ]
+  },
+  {
+    "word": "result",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "result",
+    "inflections": [
+      "result",
+      "results"
+    ],
+    "countable": true
+  },
+  {
+    "word": "reveal",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "reveal",
+    "inflections": [
+      "reveal",
+      "reveals",
+      "revealed",
+      "revealing"
+    ]
+  },
+  {
+    "word": "rhythm",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "rhythm",
+    "inflections": [
+      "rhythm",
+      "rhythms"
+    ],
+    "countable": true
+  },
+  {
+    "word": "rigid",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "rigid"
+  },
+  {
+    "word": "rip",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "rip",
+    "inflections": [
+      "rip",
+      "rips",
+      "ripped",
+      "ripping"
+    ]
+  },
+  {
+    "word": "rival",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "rival",
+    "inflections": [
+      "rival",
+      "rivals"
+    ],
+    "countable": true
+  },
+  {
+    "word": "rod",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "rod",
+    "inflections": [
+      "rod",
+      "rods"
+    ],
+    "countable": true
+  },
+  {
+    "word": "rot",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "rot",
+    "inflections": [
+      "rot",
+      "rots",
+      "rotted",
+      "rotting"
+    ]
+  },
+  {
+    "word": "route",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "route",
+    "inflections": [
+      "route",
+      "routes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "ruin",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "ruin",
+    "inflections": [
+      "ruin",
+      "ruins",
+      "ruined",
+      "ruining"
+    ]
+  },
+  {
+    "word": "rush",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "rush",
+    "inflections": [
+      "rush",
+      "rushes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "sake",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "sake",
+    "inflections": [
+      "sake",
+      "sakes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "satisfy",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "satisfy",
+    "inflections": [
+      "satisfy",
+      "satisfies",
+      "satisfied"
+    ]
+  },
+  {
+    "word": "scare",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "scare",
+    "inflections": [
+      "scare",
+      "scares",
+      "scared",
+      "scaring"
+    ]
+  },
+  {
+    "word": "schedule",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "schedule",
+    "inflections": [
+      "schedule",
+      "schedules"
+    ],
+    "countable": true
+  },
+  {
+    "word": "scope",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "scope",
+    "inflections": [
+      "scope",
+      "scopes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "scream",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "scream",
+    "inflections": [
+      "scream",
+      "screams",
+      "screamed",
+      "screaming"
+    ]
+  },
+  {
+    "word": "sculpture",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "sculpture",
+    "inflections": [
+      "sculpture",
+      "sculptures"
+    ],
+    "countable": true
+  },
+  {
+    "word": "secretary",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "secretary",
+    "inflections": [
+      "secretary",
+      "secretaries"
+    ],
+    "countable": true
+  },
+  {
+    "word": "seed",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "seed",
+    "inflections": [
+      "seed",
+      "seeds"
+    ],
+    "countable": true
+  },
+  {
+    "word": "sensible",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "sensible"
+  },
+  {
+    "word": "servant",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "servant",
+    "inflections": [
+      "servant",
+      "servants"
+    ],
+    "countable": true
+  },
+  {
+    "word": "severe",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "severe"
+  },
+  {
+    "word": "shallow",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "shallow"
+  },
+  {
+    "word": "sheer",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "sheer"
+  },
+  {
+    "word": "shelter",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "shelter",
+    "inflections": [
+      "shelter",
+      "shelters"
+    ],
+    "countable": true
+  },
+  {
+    "word": "shiver",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "shiver",
+    "inflections": [
+      "shiver",
+      "shivers",
+      "shivered",
+      "shivering"
+    ]
+  },
+  {
+    "word": "shot",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "shot",
+    "inflections": [
+      "shot",
+      "shots"
+    ],
+    "countable": true
+  },
+  {
+    "word": "sigh",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "sigh",
+    "inflections": [
+      "sigh",
+      "sighs"
+    ],
+    "countable": true
+  },
+  {
+    "word": "silent",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "silent"
+  },
+  {
+    "word": "sincere",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "sincere"
+  },
+  {
+    "word": "site",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "site",
+    "inflections": [
+      "site",
+      "sites"
+    ],
+    "countable": true
+  },
+  {
+    "word": "ski",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "ski",
+    "inflections": [
+      "ski",
+      "skis",
+      "skied"
+    ]
+  },
+  {
+    "word": "skull",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "skull",
+    "inflections": [
+      "skull",
+      "skulls"
+    ],
+    "countable": true
+  },
+  {
+    "word": "slave",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "slave",
+    "inflections": [
+      "slave",
+      "slaves"
+    ],
+    "countable": true
+  },
+  {
+    "word": "slight",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "slight"
+  },
+  {
+    "word": "smash",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "smash",
+    "inflections": [
+      "smash",
+      "smashes",
+      "smashed",
+      "smashing"
+    ]
+  },
+  {
+    "word": "soar",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "soar",
+    "inflections": [
+      "soar",
+      "soars",
+      "soared",
+      "soaring"
+    ]
+  },
+  {
+    "word": "society",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "society",
+    "inflections": [
+      "society",
+      "societies"
+    ],
+    "countable": true
+  },
+  {
+    "word": "solar",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "solar"
+  },
+  {
+    "word": "somehow",
+    "pos": [
+      "adverb"
+    ],
+    "lemma": "somehow"
+  },
+  {
+    "word": "sorrow",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "sorrow",
+    "inflections": [
+      "sorrow",
+      "sorrows"
+    ],
+    "countable": true
+  },
+  {
+    "word": "source",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "source",
+    "inflections": [
+      "source",
+      "sources"
+    ],
+    "countable": true
+  },
+  {
+    "word": "span",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "span",
+    "inflections": [
+      "span",
+      "spans"
+    ],
+    "countable": true
+  },
+  {
+    "word": "spatial",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "spatial"
+  },
+  {
+    "word": "specific",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "specific"
+  },
+  {
+    "word": "spider",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "spider",
+    "inflections": [
+      "spider",
+      "spiders"
+    ],
+    "countable": true
+  },
+  {
+    "word": "spine",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "spine",
+    "inflections": [
+      "spine",
+      "spines"
+    ],
+    "countable": true
+  },
+  {
+    "word": "split",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "split",
+    "inflections": [
+      "split",
+      "splits"
+    ]
+  },
+  {
+    "word": "sponsor",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "sponsor",
+    "inflections": [
+      "sponsor",
+      "sponsors"
+    ],
+    "countable": true
+  },
+  {
+    "word": "sprinkle",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "sprinkle",
+    "inflections": [
+      "sprinkle",
+      "sprinkles",
+      "sprinkled",
+      "sprinkling"
+    ]
+  },
+  {
+    "word": "staff",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "staff",
+    "inflections": [
+      "staff",
+      "staffs"
+    ],
+    "countable": false
+  },
+  {
+    "word": "stake",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "stake",
+    "inflections": [
+      "stake",
+      "stakes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "stare",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "stare",
+    "inflections": [
+      "stare",
+      "stares",
+      "stared",
+      "staring"
+    ]
+  },
+  {
+    "word": "statue",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "statue",
+    "inflections": [
+      "statue",
+      "statues"
+    ],
+    "countable": true
+  },
+  {
+    "word": "steel",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "steel",
+    "inflections": [
+      "steel",
+      "steels"
+    ],
+    "countable": false
+  },
+  {
+    "word": "stem",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "stem",
+    "inflections": [
+      "stem",
+      "stems"
+    ],
+    "countable": true
+  },
+  {
+    "word": "sting",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "sting",
+    "inflections": [
+      "sting",
+      "stings",
+      "stung"
+    ]
+  },
+  {
+    "word": "stocking",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "stocking",
+    "inflections": [
+      "stocking",
+      "stockings"
+    ],
+    "countable": true
+  },
+  {
+    "word": "stout",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "stout"
+  },
+  {
+    "word": "strap",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "strap",
+    "inflections": [
+      "strap",
+      "straps"
+    ],
+    "countable": true
+  },
+  {
+    "word": "strengthen",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "strengthen",
+    "inflections": [
+      "strengthen",
+      "strengthens",
+      "strengthened",
+      "strengthening"
+    ]
+  },
+  {
+    "word": "strict",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "strict"
+  },
+  {
+    "word": "strip",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "strip",
+    "inflections": [
+      "strip",
+      "strips"
+    ],
+    "countable": true
+  },
+  {
+    "word": "stroke",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "stroke",
+    "inflections": [
+      "stroke",
+      "strokes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "stuff",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "stuff",
+    "inflections": [
+      "stuff",
+      "stuffs"
+    ],
+    "countable": false
+  },
+  {
+    "word": "style",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "style",
+    "inflections": [
+      "style",
+      "styles"
+    ],
+    "countable": true
+  },
+  {
+    "word": "subsidy",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "subsidy",
+    "inflections": [
+      "subsidy",
+      "subsidies"
+    ],
+    "countable": true
+  },
+  {
+    "word": "subtle",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "subtle"
+  },
+  {
+    "word": "succeed",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "succeed",
+    "inflections": [
+      "succeed",
+      "succeeds",
+      "succeeded",
+      "succeeding"
+    ]
+  },
+  {
+    "word": "sum",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "sum",
+    "inflections": [
+      "sum",
+      "sums"
+    ],
+    "countable": true
+  },
+  {
+    "word": "superior",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "superior"
+  },
+  {
+    "word": "supply",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "supply",
+    "inflections": [
+      "supply",
+      "supplies"
+    ],
+    "countable": true
+  },
+  {
+    "word": "surface",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "surface",
+    "inflections": [
+      "surface",
+      "surfaces"
+    ],
+    "countable": true
+  },
+  {
+    "word": "surrender",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "surrender",
+    "inflections": [
+      "surrender",
+      "surrenders",
+      "surrendered",
+      "surrendering"
+    ]
+  },
+  {
+    "word": "survival",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "survival",
+    "inflections": [
+      "survival",
+      "survivals"
+    ],
+    "countable": false
+  },
+  {
+    "word": "suspend",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "suspend",
+    "inflections": [
+      "suspend",
+      "suspends",
+      "suspended",
+      "suspending"
+    ]
+  },
+  {
+    "word": "swear",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "swear",
+    "inflections": [
+      "swear",
+      "swears",
+      "swore",
+      "sworn"
+    ]
+  },
+  {
+    "word": "swift",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "swift"
+  },
+  {
+    "word": "sword",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "sword",
+    "inflections": [
+      "sword",
+      "swords"
+    ],
+    "countable": true
+  },
+  {
+    "word": "symptom",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "symptom",
+    "inflections": [
+      "symptom",
+      "symptoms"
+    ],
+    "countable": true
+  },
+  {
+    "word": "tap",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "tap",
+    "inflections": [
+      "tap",
+      "taps"
+    ],
+    "countable": true
+  },
+  {
+    "word": "tax",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "tax",
+    "inflections": [
+      "tax",
+      "taxes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "telephone",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "telephone",
+    "inflections": [
+      "telephone",
+      "telephones"
+    ],
+    "countable": true
+  },
+  {
+    "word": "tension",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "tension",
+    "inflections": [
+      "tension",
+      "tensions"
+    ],
+    "countable": true
+  },
+  {
+    "word": "terminal",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "terminal",
+    "inflections": [
+      "terminal",
+      "terminals"
+    ],
+    "countable": true
+  },
+  {
+    "word": "terror",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "terror",
+    "inflections": [
+      "terror",
+      "terrors"
+    ],
+    "countable": false
+  },
+  {
+    "word": "theme",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "theme",
+    "inflections": [
+      "theme",
+      "themes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "thief",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "thief",
+    "inflections": [
+      "thief",
+      "thieves"
+    ],
+    "countable": true
+  },
+  {
+    "word": "threat",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "threat",
+    "inflections": [
+      "threat",
+      "threats"
+    ],
+    "countable": true
+  },
+  {
+    "word": "tide",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "tide",
+    "inflections": [
+      "tide",
+      "tides"
+    ],
+    "countable": true
+  },
+  {
+    "word": "timber",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "timber",
+    "inflections": [
+      "timber",
+      "timbers"
+    ],
+    "countable": false
+  },
+  {
+    "word": "tissue",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "tissue",
+    "inflections": [
+      "tissue",
+      "tissues"
+    ],
+    "countable": true
+  },
+  {
+    "word": "topic",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "topic",
+    "inflections": [
+      "topic",
+      "topics"
+    ],
+    "countable": true
+  },
+  {
+    "word": "toss",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "toss",
+    "inflections": [
+      "toss",
+      "tosses",
+      "tossed",
+      "tossing"
+    ]
+  },
+  {
+    "word": "toward",
+    "pos": [
+      "preposition"
+    ],
+    "lemma": "toward"
+  },
+  {
+    "word": "tragedy",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "tragedy",
+    "inflections": [
+      "tragedy",
+      "tragedies"
+    ],
+    "countable": true
+  },
+  {
+    "word": "transform",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "transform",
+    "inflections": [
+      "transform",
+      "transforms",
+      "transformed",
+      "transforming"
+    ]
+  },
+  {
+    "word": "trap",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "trap",
+    "inflections": [
+      "trap",
+      "traps"
+    ],
+    "countable": true
+  },
+  {
+    "word": "treasure",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "treasure",
+    "inflections": [
+      "treasure",
+      "treasures"
+    ],
+    "countable": true
+  },
+  {
+    "word": "trend",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "trend",
+    "inflections": [
+      "trend",
+      "trends"
+    ],
+    "countable": true
+  },
+  {
+    "word": "trick",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "trick",
+    "inflections": [
+      "trick",
+      "tricks"
+    ],
+    "countable": true
+  },
+  {
+    "word": "troop",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "troop",
+    "inflections": [
+      "troop",
+      "troops"
+    ],
+    "countable": true
+  },
+  {
+    "word": "truth",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "truth",
+    "inflections": [
+      "truth",
+      "truths"
+    ],
+    "countable": true
+  },
+  {
+    "word": "tug",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "tug",
+    "inflections": [
+      "tug",
+      "tugs",
+      "tugged"
+    ]
+  },
+  {
+    "word": "tune",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "tune",
+    "inflections": [
+      "tune",
+      "tunes"
+    ],
+    "countable": true
+  },
+  {
+    "word": "tutor",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "tutor",
+    "inflections": [
+      "tutor",
+      "tutors"
+    ],
+    "countable": true
+  },
+  {
+    "word": "ultimate",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "ultimate"
+  },
+  {
+    "word": "underneath",
+    "pos": [
+      "preposition"
+    ],
+    "lemma": "underneath"
+  },
+  {
+    "word": "unemployed",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "unemployed"
+  },
+  {
+    "word": "unique",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "unique"
+  },
+  {
+    "word": "universal",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "universal"
+  },
+  {
+    "word": "unlike",
+    "pos": [
+      "preposition"
+    ],
+    "lemma": "unlike"
+  },
+  {
+    "word": "unlock",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "unlock",
+    "inflections": [
+      "unlock",
+      "unlocks",
+      "unlocked",
+      "unlocking"
+    ]
+  },
+  {
+    "word": "unprecedented",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "unprecedented"
+  },
+  {
+    "word": "upper",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "upper"
+  },
+  {
+    "word": "urge",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "urge",
+    "inflections": [
+      "urge",
+      "urges",
+      "urged",
+      "urging"
+    ]
+  },
+  {
+    "word": "utensil",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "utensil",
+    "inflections": [
+      "utensil",
+      "utensils"
+    ],
+    "countable": true
+  },
+  {
+    "word": "vacuum",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "vacuum",
+    "inflections": [
+      "vacuum",
+      "vacuums"
+    ],
+    "countable": true
+  },
+  {
+    "word": "valley",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "valley",
+    "inflections": [
+      "valley",
+      "valleys"
+    ],
+    "countable": true
+  },
+  {
+    "word": "various",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "various"
+  },
+  {
+    "word": "vehicle",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "vehicle",
+    "inflections": [
+      "vehicle",
+      "vehicles"
+    ],
+    "countable": true
+  },
+  {
+    "word": "version",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "version",
+    "inflections": [
+      "version",
+      "versions"
+    ],
+    "countable": true
+  },
+  {
+    "word": "veteran",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "veteran",
+    "inflections": [
+      "veteran",
+      "veterans"
+    ],
+    "countable": true
+  },
+  {
+    "word": "vice",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "vice",
+    "inflections": [
+      "vice",
+      "vices"
+    ],
+    "countable": true
+  },
+  {
+    "word": "video",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "video",
+    "inflections": [
+      "video",
+      "videos"
+    ],
+    "countable": true
+  },
+  {
+    "word": "virtual",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "virtual"
+  },
+  {
+    "word": "visa",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "visa",
+    "inflections": [
+      "visa",
+      "visas"
+    ],
+    "countable": true
+  },
+  {
+    "word": "vital",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "vital"
+  },
+  {
+    "word": "vocational",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "vocational"
+  },
+  {
+    "word": "wagon",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "wagon",
+    "inflections": [
+      "wagon",
+      "wagons"
+    ],
+    "countable": true
+  },
+  {
+    "word": "ward",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "ward",
+    "inflections": [
+      "ward",
+      "wards"
+    ],
+    "countable": true
+  },
+  {
+    "word": "warrior",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "warrior",
+    "inflections": [
+      "warrior",
+      "warriors"
+    ],
+    "countable": true
+  },
+  {
+    "word": "weapon",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "weapon",
+    "inflections": [
+      "weapon",
+      "weapons"
+    ],
+    "countable": true
+  },
+  {
+    "word": "weep",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "weep",
+    "inflections": [
+      "weep",
+      "weeps",
+      "wept"
+    ]
+  },
+  {
+    "word": "wheat",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "wheat",
+    "inflections": [
+      "wheat",
+      "wheats"
+    ],
+    "countable": false
+  },
+  {
+    "word": "whistle",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "whistle",
+    "inflections": [
+      "whistle",
+      "whistles"
+    ],
+    "countable": true
+  },
+  {
+    "word": "width",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "width",
+    "inflections": [
+      "width",
+      "widths"
+    ],
+    "countable": false
+  },
+  {
+    "word": "windy",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "windy"
+  },
+  {
+    "word": "wise",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "wise"
+  },
+  {
+    "word": "withdraw",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "withdraw",
+    "inflections": [
+      "withdraw",
+      "withdraws",
+      "withdrew",
+      "withdrawn"
+    ]
+  },
+  {
+    "word": "worn",
+    "pos": [
+      "adjective"
+    ],
+    "lemma": "worn"
+  },
+  {
+    "word": "wrap",
+    "pos": [
+      "verb"
+    ],
+    "lemma": "wrap",
+    "inflections": [
+      "wrap",
+      "wraps",
+      "wrapped",
+      "wrapping"
+    ]
+  },
+  {
+    "word": "yawn",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "yawn",
+    "inflections": [
+      "yawn",
+      "yawns"
+    ],
+    "countable": true
+  },
+  {
+    "word": "zone",
+    "pos": [
+      "noun"
+    ],
+    "lemma": "zone",
+    "inflections": [
+      "zone",
+      "zones"
+    ],
+    "countable": true
+  }
+]

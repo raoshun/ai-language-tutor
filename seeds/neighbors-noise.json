@@ -1,0 +1,161 @@
+{
+  "title": "Music After Midnight",
+  "level": "B2",
+  "summary": "真夜中の音楽で眠れない住人が、管理人を交えて上の階の住人に騒音を相談する。",
+  "speakers": [
+    {
+      "id": "s1",
+      "name": "Sana",
+      "role_label": "resident",
+      "persona": "tired, polite but firm"
+    },
+    {
+      "id": "s2",
+      "name": "Marco",
+      "role_label": "building manager",
+      "persona": "fair, calm, solution-focused"
+    },
+    {
+      "id": "s3",
+      "name": "Theo",
+      "role_label": "neighbor upstairs",
+      "persona": "embarrassed, but pretty easygoing"
+    }
+  ],
+  "turns": [
+    {
+      "index": 0,
+      "speaker_id": "s1",
+      "text": "Thanks for meeting me, Marco. There's something odd going on upstairs.",
+      "stage_note": "in the hallway, holding coffee",
+      "ja": "来てくれてありがとう、マルコさん。上の階でおかしいことがあって。",
+      "variants": []
+    },
+    {
+      "index": 1,
+      "speaker_id": "s2",
+      "text": "You look exhausted. Is the music keeping you awake?",
+      "stage_note": "frowning with concern",
+      "ja": "かなり寝不足ですね。音楽で眠れないんですか？",
+      "variants": []
+    },
+    {
+      "index": 2,
+      "speaker_id": "s1",
+      "text": "For three nights now, loud drums around one every morning.",
+      "stage_note": "counting on her fingers",
+      "ja": "三晩続けて、毎朝一時ごろからドラムがうるさいんです。",
+      "variants": []
+    },
+    {
+      "index": 3,
+      "speaker_id": "s3",
+      "text": "Wait, are you talking about me? I'm so, so sorry.",
+      "stage_note": "stepping out of his door",
+      "ja": "待って、それって僕のこと？ほんとに、ほんとにごめんなさい。",
+      "variants": []
+    },
+    {
+      "index": 4,
+      "speaker_id": "s2",
+      "text": "Theo, no one's in trouble. Sana just wants a plan.",
+      "stage_note": "raising a hand calmly",
+      "ja": "テオさん、誰も怒っていませんよ。サナさんが対策を決めたいだけで。",
+      "variants": []
+    },
+    {
+      "index": 5,
+      "speaker_id": "s1",
+      "text": "Exactly. I practice piano myself, so I'm not against music.",
+      "stage_note": "holding up a hand",
+      "ja": "そうなんです。私自身ピアノをやってるから、音楽が嫌なんじゃないんです。",
+      "variants": []
+    },
+    {
+      "index": 6,
+      "speaker_id": "s3",
+      "text": "I've been rehearsing for my sister's wedding this weekend.",
+      "stage_note": "scratching his head",
+      "ja": "今週末、姉の結婚式があって、そのために練習してました。",
+      "variants": []
+    },
+    {
+      "index": 7,
+      "speaker_id": "s1",
+      "text": "Oh, that changes things. How much longer is this going on?",
+      "stage_note": "softening immediately",
+      "ja": "まあ、それなら話がちがう。もうどれだけ続くんですか？",
+      "variants": []
+    },
+    {
+      "index": 8,
+      "speaker_id": "s3",
+      "text": "Just two more days, and I'll use headphones from now on.",
+      "stage_note": "nodding seriously",
+      "ja": "あと二日で、今日からはヘッドホンにします。",
+      "variants": []
+    },
+    {
+      "index": 9,
+      "speaker_id": "s2",
+      "text": "Sounds good to me. Text me if the drums come back.",
+      "stage_note": "pulling out his phone",
+      "ja": "それでいいと思います。またドラムが鳴ったら連絡してください。",
+      "variants": []
+    },
+    {
+      "index": 10,
+      "speaker_id": "s3",
+      "text": "Deal. And good luck sleeping tonight, I truly mean that.",
+      "stage_note": "grinning slightly",
+      "ja": "決まり。今夜はゆっくり眠ってください、本当に悪かったです。",
+      "variants": []
+    },
+    {
+      "index": 11,
+      "speaker_id": "s1",
+      "text": "Thanks, everyone. See you both at the elevators later.",
+      "stage_note": "unlocking her door",
+      "ja": "二人ともありがとう。またエレベーターで会いましょう。",
+      "variants": []
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "exhausted",
+      "meaning_ja": "疲れ果てて"
+    },
+    {
+      "word": "keeping you awake",
+      "meaning_ja": "眠らせずにいる"
+    },
+    {
+      "word": "drums",
+      "meaning_ja": "ドラム"
+    },
+    {
+      "word": "in trouble",
+      "meaning_ja": "お仕置きなしで、まずい立場にならずに"
+    },
+    {
+      "word": "rehearsing",
+      "meaning_ja": "（発表のために）練習する"
+    },
+    {
+      "word": "wedding",
+      "meaning_ja": "結婚式"
+    },
+    {
+      "word": "headphones",
+      "meaning_ja": "ヘッドホン"
+    },
+    {
+      "word": "come back",
+      "meaning_ja": "また戻る、復活する"
+    },
+    {
+      "word": "deal",
+      "meaning_ja": "了解、約束"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "title": "Coffee for One to Go",
+  "level": "A1",
+  "summary": "糖分を控えることにした客が、コーヒー店でブラックコーヒーを頼む。",
+  "speakers": [
+    {
+      "id": "s1",
+      "name": "Mio",
+      "role_label": "customer",
+      "persona": "cheerful, careful about sugar"
+    },
+    {
+      "id": "s2",
+      "name": "Ren",
+      "role_label": "barista",
+      "persona": "warm, quick, likes small talk"
+    }
+  ],
+  "turns": [
+    {
+      "index": 0,
+      "speaker_id": "s2",
+      "text": "Hi! What can I get started for you today?",
+      "stage_note": "wiping down the counter",
+      "ja": "いらっしゃいませ。何をなさいますか？",
+      "variants": [
+        "Hi! What can I get you?"
+      ]
+    },
+    {
+      "index": 1,
+      "speaker_id": "s1",
+      "text": "Could I get a medium latte, with oat milk please?",
+      "stage_note": "reading the menu board",
+      "ja": "ラテのMサイズを、オーツミルクでお願いします。",
+      "variants": []
+    },
+    {
+      "index": 2,
+      "speaker_id": "s2",
+      "text": "Sure thing. Did you want anything sweet with that?",
+      "stage_note": "reaching for a cup",
+      "ja": "かしこまりました。甘いものもいかがですか？",
+      "variants": []
+    },
+    {
+      "index": 3,
+      "speaker_id": "s1",
+      "text": "Hmm, I'm trying to cut back on sugar, so maybe just the coffee.",
+      "stage_note": "looking at the pastries",
+      "ja": "うーん、糖分を控えているところなので、コーヒーだけにしておきます。",
+      "variants": []
+    },
+    {
+      "index": 4,
+      "speaker_id": "s2",
+      "text": "Smart move. The vanilla syrup is famous, but I won't push it.",
+      "stage_note": "smiling behind the machine",
+      "ja": "えらい！うちのバニラシロップは人気なんですけど、押しかけませんよ。",
+      "variants": []
+    },
+    {
+      "index": 5,
+      "speaker_id": "s1",
+      "text": "Maybe next time! For now, a small black coffee is plenty.",
+      "stage_note": "zipping up her jacket",
+      "ja": "次回はぜひ！今日はブラックのSサイズで十分ですよ。",
+      "variants": [
+        "Next time! Black coffee today."
+      ]
+    },
+    {
+      "index": 6,
+      "speaker_id": "s2",
+      "text": "You got it. That'll be two eighty, and your coffee's almost ready.",
+      "stage_note": "starting the espresso machine",
+      "ja": "了解です。280円です。コーヒーはもうすぐできますね。",
+      "variants": []
+    },
+    {
+      "index": 7,
+      "speaker_id": "s1",
+      "text": "Here you go. Thanks, I really needed this this morning!",
+      "stage_note": "tapping her card",
+      "ja": "はい。ありがとう、今朝はほんとにこれが必要だったんです！",
+      "variants": []
+    },
+    {
+      "index": 8,
+      "speaker_id": "s2",
+      "text": "Anytime! I'll write your name on the cup so we don't mix it up.",
+      "stage_note": "grabbing a marker",
+      "ja": "どういたしまして！間違えないようにカップに名前を書きますね。",
+      "variants": []
+    },
+    {
+      "index": 9,
+      "speaker_id": "s1",
+      "text": "It's Mio, with an M. Have a good one, see you soon!",
+      "stage_note": "stepping aside",
+      "ja": "Mioです、MのM。いい一日を、また来ますね！",
+      "variants": []
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "latte",
+      "meaning_ja": "ラテ"
+    },
+    {
+      "word": "oat milk",
+      "meaning_ja": "オーツミルク"
+    },
+    {
+      "word": "cut back on",
+      "meaning_ja": "（摂取量を）控える"
+    },
+    {
+      "word": "syrup",
+      "meaning_ja": "シロップ"
+    },
+    {
+      "word": "push",
+      "meaning_ja": "（勧めを）強くかける"
+    },
+    {
+      "word": "plenty",
+      "meaning_ja": "じゅうぶん、それだけで十分"
+    },
+    {
+      "word": "black coffee",
+      "meaning_ja": "ブラックコーヒー"
+    },
+    {
+      "word": "mix it up",
+      "meaning_ja": "取り違える"
+    },
+    {
+      "word": "have a good one",
+      "meaning_ja": "いい一日を（別れのあいさつ）"
+    }
+  ]
+}

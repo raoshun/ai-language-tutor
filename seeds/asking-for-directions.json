@@ -1,0 +1,133 @@
+{
+  "title": "Lost On the Way",
+  "level": "A2",
+  "summary": "地図の電池が切れた旅人が、駅への道を道行く人にたずねる。",
+  "speakers": [
+    {
+      "id": "s1",
+      "name": "Tomo",
+      "role_label": "lost traveler",
+      "persona": "flustered but grateful"
+    },
+    {
+      "id": "s2",
+      "name": "Kenji",
+      "role_label": "local passerby",
+      "persona": "patient, clear, friendly"
+    }
+  ],
+  "turns": [
+    {
+      "index": 0,
+      "speaker_id": "s1",
+      "text": "Excuse me, sorry to bother you, but could you point me to the train station?",
+      "stage_note": "holding a dead phone",
+      "ja": "すみません、お忙しいところ悪いんですけど、駅ってどちらですか？",
+      "variants": []
+    },
+    {
+      "index": 1,
+      "speaker_id": "s2",
+      "text": "Sure! Just go straight, then turn left at the crosswalk.",
+      "stage_note": "pointing down the street",
+      "ja": "もちろん。まっすぐ歩いて、横断歩道を左です。",
+      "variants": []
+    },
+    {
+      "index": 2,
+      "speaker_id": "s1",
+      "text": "Left at the lights, got it. How long will that take me on foot?",
+      "stage_note": "turning to face the road",
+      "ja": "信号で左ですね、わかりました。歩いてどれくらいかかりますか？",
+      "variants": [
+        "How far is it walking?"
+      ]
+    },
+    {
+      "index": 3,
+      "speaker_id": "s2",
+      "text": "Maybe fifteen minutes. Honestly, the bus would be quicker.",
+      "stage_note": "checking his watch",
+      "ja": "たぶん15分ですね。正直、バスのほうが早いですよ。",
+      "variants": []
+    },
+    {
+      "index": 4,
+      "speaker_id": "s1",
+      "text": "My phone's completely dead, so I can't check the bus schedule.",
+      "stage_note": "shaking the phone",
+      "ja": "スマホが完全に電源切れちゃって、バスの時刻表も見られないんです。",
+      "variants": []
+    },
+    {
+      "index": 5,
+      "speaker_id": "s2",
+      "text": "The bus leaves every ten minutes from the stop over there.",
+      "stage_note": "nodding toward the shelter",
+      "ja": "あそこにある停留所から、バスは10分おきに出ますよ。",
+      "variants": []
+    },
+    {
+      "index": 6,
+      "speaker_id": "s1",
+      "text": "You're a lifesaver. I was about to ask three strangers already.",
+      "stage_note": "laughing nervously",
+      "ja": "助かりました。もう三人くらいに声をかけるところだったんです。",
+      "variants": []
+    },
+    {
+      "index": 7,
+      "speaker_id": "s2",
+      "text": "No worries at all. If you get lost again, just stop someone.",
+      "stage_note": "giving a small wave",
+      "ja": "全然気にしないで。また迷ったら、誰かに声をかけてみてください。",
+      "variants": []
+    },
+    {
+      "index": 8,
+      "speaker_id": "s1",
+      "text": "I will. Thank you so much for your help, have a great day!",
+      "stage_note": "walking off, relieved",
+      "ja": "そうします。ほんとにありがとうございました、いい一日を！",
+      "variants": []
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "bother",
+      "meaning_ja": "（人を）煩わせる"
+    },
+    {
+      "word": "point me to",
+      "meaning_ja": "〜への道を教える"
+    },
+    {
+      "word": "straight",
+      "meaning_ja": "まっすぐ"
+    },
+    {
+      "word": "crosswalk",
+      "meaning_ja": "横断歩道"
+    },
+    {
+      "word": "on foot",
+      "meaning_ja": "歩いて"
+    },
+    {
+      "word": "schedule",
+      "meaning_ja": "時刻表"
+    },
+    {
+      "word": "stop",
+      "meaning_ja": "（バスの）停留所"
+    },
+    {
+      "word": "lifesaver",
+      "meaning_ja": "救世主、大きな助けになった人"
+    },
+    {
+      "word": "strangers",
+      "meaning_ja": "見知らぬ人"
+    }
+  ]
+}

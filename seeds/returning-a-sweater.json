@@ -1,0 +1,141 @@
+{
+  "title": "Swapping a Small Sweater",
+  "level": "B1",
+  "summary": "洗濯したら縮んでしまったセーターを、お店で大きいサイズに交換してもらう。",
+  "speakers": [
+    {
+      "id": "s1",
+      "name": "Haru",
+      "role_label": "customer",
+      "persona": "polite, unsure about store rules"
+    },
+    {
+      "id": "s2",
+      "name": "Ema",
+      "role_label": "clerk",
+      "persona": "calm, friendly, businesslike"
+    }
+  ],
+  "turns": [
+    {
+      "index": 0,
+      "speaker_id": "s2",
+      "text": "Hi there! Did you find something you like today?",
+      "stage_note": "folding shirts nearby",
+      "ja": "いらっしゃいませ。お気に召すものは見つかりましたか？",
+      "variants": []
+    },
+    {
+      "index": 1,
+      "speaker_id": "s1",
+      "text": "I bought this sweater last weekend, but it doesn't fit anymore.",
+      "stage_note": "holding up the sweater",
+      "ja": "先週の週末にこのセーターを買ったんですけど、もう着られなくなってしまって。",
+      "variants": []
+    },
+    {
+      "index": 2,
+      "speaker_id": "s2",
+      "text": "Oh no! Did you wash it already, or is the size just wrong?",
+      "stage_note": "checking the tag",
+      "ja": "あら。洗いましたか、それとももともとサイズが合わなかったですか？",
+      "variants": []
+    },
+    {
+      "index": 3,
+      "speaker_id": "s1",
+      "text": "I washed it on cold, but it still came out too small.",
+      "stage_note": "shrinking a little",
+      "ja": "水で洗ったんですけど、それでも縮んで小さくなっちゃって。",
+      "variants": []
+    },
+    {
+      "index": 4,
+      "speaker_id": "s2",
+      "text": "Got it. Do you happen to have the receipt with you?",
+      "stage_note": "opening the returns folder",
+      "ja": "なるほど。レシートはお持ちですか？",
+      "variants": [
+        "Do you have the receipt?"
+      ]
+    },
+    {
+      "index": 5,
+      "speaker_id": "s1",
+      "text": "Yes, it's right here. Could I exchange it for a large instead?",
+      "stage_note": "handing over the receipt",
+      "ja": "はい、ここにあります。大きいサイズと交換してもらえますか？",
+      "variants": [
+        "Here it is. Can I swap it?"
+      ]
+    },
+    {
+      "index": 6,
+      "speaker_id": "s2",
+      "text": "Sure thing. Let me check our stock, the large should be in the back.",
+      "stage_note": "looking at the register",
+      "ja": "もちろんです。在庫を確認しますね、Lサイズは奥にあるはずです。",
+      "variants": []
+    },
+    {
+      "index": 7,
+      "speaker_id": "s1",
+      "text": "Great! Should I wait at the counter or come back later?",
+      "stage_note": "shifting bags to the other arm",
+      "ja": "よかった！カウンターで待ってればいいですか、あとで来ますか？",
+      "variants": [
+        "Should I wait here?"
+      ]
+    },
+    {
+      "index": 8,
+      "speaker_id": "s2",
+      "text": "Just wait right here, I'll be two minutes, tops.",
+      "stage_note": "walking toward the stockroom",
+      "ja": "ここでちょっと待っていてください、長くても2分です。",
+      "variants": []
+    },
+    {
+      "index": 9,
+      "speaker_id": "s1",
+      "text": "Thanks so much for sorting that out. You've been really helpful.",
+      "stage_note": "smiling at Ema",
+      "ja": "ちゃんと対応してくださって、本当にありがとうございます。",
+      "variants": []
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "sweater",
+      "meaning_ja": "セーター"
+    },
+    {
+      "word": "washed",
+      "meaning_ja": "洗った"
+    },
+    {
+      "word": "size",
+      "meaning_ja": "サイズ"
+    },
+    {
+      "word": "receipt",
+      "meaning_ja": "レシート"
+    },
+    {
+      "word": "exchange",
+      "meaning_ja": "（商品と）交換する"
+    },
+    {
+      "word": "stock",
+      "meaning_ja": "在庫"
+    },
+    {
+      "word": "counter",
+      "meaning_ja": "カウンター"
+    },
+    {
+      "word": "tops",
+      "meaning_ja": "高く見積もって、せいぜい"
+    }
+  ]
+}

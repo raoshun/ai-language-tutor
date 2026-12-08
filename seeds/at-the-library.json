@@ -1,0 +1,141 @@
+{
+  "title": "Late Fees At the Library",
+  "level": "B1",
+  "summary": "借りていた本を紛失してしまった客が、図書館のカウンターで対処方法を相談する。",
+  "speakers": [
+    {
+      "id": "s1",
+      "name": "Nao",
+      "role_label": "library user",
+      "persona": "sheepish, but very detail-oriented"
+    },
+    {
+      "id": "s2",
+      "name": "Yui",
+      "role_label": "librarian",
+      "persona": "kind, unhurried, practical"
+    }
+  ],
+  "turns": [
+    {
+      "index": 0,
+      "speaker_id": "s2",
+      "text": "Hi again! Are you returning those books from last month?",
+      "stage_note": "smiling at the cart",
+      "ja": "あら、またでしたね。先月借りた本を返してくれる？",
+      "variants": []
+    },
+    {
+      "index": 1,
+      "speaker_id": "s1",
+      "text": "Actually, that's what I wanted to ask you about today.",
+      "stage_note": "clutching her library card",
+      "ja": "えっと、実は今日、そのことで相談があって来たんです。",
+      "variants": []
+    },
+    {
+      "index": 2,
+      "speaker_id": "s2",
+      "text": "Oh no, you have that look. Did something happen?",
+      "stage_note": "leaning on the desk",
+      "ja": "あら、その顔。なにかあったんでしょう？",
+      "variants": []
+    },
+    {
+      "index": 3,
+      "speaker_id": "s1",
+      "text": "I think I lost the novel somewhere. I've searched twice already.",
+      "stage_note": "rifling through her bag",
+      "ja": "小説をどこかで無くしたみたいです。もう二度探したんですけど。",
+      "variants": []
+    },
+    {
+      "index": 4,
+      "speaker_id": "s2",
+      "text": "It happens more than you'd think. When did you last see it?",
+      "stage_note": "opening the returns log",
+      "ja": "そんなこと、けっこうあるんですよ。最後にいつ見ました？",
+      "variants": []
+    },
+    {
+      "index": 5,
+      "speaker_id": "s1",
+      "text": "Probably on the train, two or three weeks ago now.",
+      "stage_note": "staring at the floor",
+      "ja": "たぶん電車の中ですね、二週間か三週間前くらいに。",
+      "variants": []
+    },
+    {
+      "index": 6,
+      "speaker_id": "s2",
+      "text": "You can pay a small fee, or replace it with the same copy.",
+      "stage_note": "turning the screen around",
+      "ja": "少額の弁償金を払うか、同じ本で買い替えていただくかになります。",
+      "variants": []
+    },
+    {
+      "index": 7,
+      "speaker_id": "s1",
+      "text": "Which one is easier? I don't want to cause trouble here.",
+      "stage_note": "frowning a little",
+      "ja": "どっちが簡単ですか？ここで迷惑をかけたくなくて。",
+      "variants": [
+        "Which is easier?"
+      ]
+    },
+    {
+      "index": 8,
+      "speaker_id": "s2",
+      "text": "Just pay the fee. It clears your record, and you're done.",
+      "stage_note": "typing in her number",
+      "ja": "弁償金だけで大丈夫ですよ。記録も消えて、それだけで済みになります。",
+      "variants": []
+    },
+    {
+      "index": 9,
+      "speaker_id": "s1",
+      "text": "Perfect. Thanks for being so understanding, I really appreciate it.",
+      "stage_note": "handing over her card",
+      "ja": "わかっていただいてよかったです、本当に助かりました。",
+      "variants": []
+    }
+  ],
+  "vocabulary": [
+    {
+      "word": "returning",
+      "meaning_ja": "（品物を）返す"
+    },
+    {
+      "word": "lost",
+      "meaning_ja": "なくした"
+    },
+    {
+      "word": "novel",
+      "meaning_ja": "小説"
+    },
+    {
+      "word": "last see",
+      "meaning_ja": "最後に見る"
+    },
+    {
+      "word": "fee",
+      "meaning_ja": "料金、弁償金"
+    },
+    {
+      "word": "replace",
+      "meaning_ja": "（同じものと）取り替える"
+    },
+    {
+      "word": "cause trouble",
+      "meaning_ja": "迷惑をかける"
+    },
+    {
+      "word": "clear",
+      "meaning_ja": "（記録を）消す"
+    },
+    {
+      "word": "understanding",
+      "meaning_ja": "理解がある、寛容な"
+    }
+  ]
+}
